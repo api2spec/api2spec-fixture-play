@@ -1,0 +1,26 @@
+services:
+  app:
+    build: .
+    ports:
+      - "9000:9000"
+    volumes:
+      - .:/app
+      - sbt-cache:/root/.sbt
+      - ivy-cache:/root/.ivy2
+    command: sbt run
+
+  dev:
+    build: .
+    ports:
+      - "9000:9000"
+    volumes:
+      - .:/app
+      - sbt-cache:/root/.sbt
+      - ivy-cache:/root/.ivy2
+    command: bash
+    stdin_open: true
+    tty: true
+
+volumes:
+  sbt-cache:
+  ivy-cache:
