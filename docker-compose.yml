@@ -21,6 +21,14 @@ services:
     stdin_open: true
     tty: true
 
+  test:
+    build: .
+    volumes:
+      - .:/app
+      - sbt-cache:/root/.sbt
+      - ivy-cache:/root/.ivy2
+    command: sbt test
+
 volumes:
   sbt-cache:
   ivy-cache:

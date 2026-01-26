@@ -11,3 +11,5 @@ GET     /users/:userId/posts        controllers.UserController.posts(userId: Int
 GET     /posts                      controllers.PostController.list(limit: Option[Int], offset: Option[Int])
 GET     /posts/:id                  controllers.PostController.get(id: Int)
 POST    /posts                      controllers.PostController.create
+PUT     /posts/:id                  controllers.PostController.update(id: Int)
+DELETE  /posts/:id                  controllers.PostController.delete(id: Int)

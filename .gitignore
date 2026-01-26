@@ -3,3 +3,6 @@ target/
 *.iml
 project/target/
 project/project/
+
+# Claude Code
+.claude/

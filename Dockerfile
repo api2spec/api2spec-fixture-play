@@ -1,4 +1,4 @@
-FROM sbtscala/scala-sbt:eclipse-temurin-21.0.1_12_1.9.8_3.3.1
+FROM sbtscala/scala-sbt:eclipse-temurin-21.0.8_9_1.12.0_3.3.7
 
 WORKDIR /app
 
