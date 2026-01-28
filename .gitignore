@@ -1,8 +1,29 @@
+# Build outputs
 target/
-.idea/
-*.iml
 project/target/
 project/project/
+
+# Scala tooling
+.bsp/
+.metals/
+.bloop/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+
+# IDE - VS Code
+.vscode/
+
+# OS
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
 
 # Claude Code
 .claude/
